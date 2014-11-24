@@ -10,9 +10,9 @@
 + \\s0, \\s[0], \\i[0], 
 + \\b[0], \\n, \\n[half], \\c, \\![*]
 + \\w8, \\_w[800], \\x, \\t, \\_q, \\_s
-+ \\q[Title,ID], \\q[Title,OnID,r0,r1,...], \\_a[ID], \\j[ID]
++ \\q[Title,ID], \\q[Title,OnID,r0,r1,...], \\_a[ID], \\j[ID], \\![set,choicetimeout,time], \*
++ \\e, \\
 + \\![open,communicatebox], \\![open,inputbox,ID,sec,text,opt,...]
-+ \\e
 + \\![raise,ID,r0,r1,r2...]
 
 ### SHIORI Event
