@@ -6,6 +6,13 @@
 
 以下**_斜体太字_**は未実装(ikagaka.ikagaka.js@0.1.1)
 
+### Shiori
++ kawari
++ yaya
++ satori
++ miyojs
+(without SAORI, MAKOTO)
+
 ### SakuraScript
 + \\h, \\u, \\0, \\1, \\p0, \\p[0]
 + \\s0, \\s[0], \\i[0], **_\\![bind,category,part,1]_**
