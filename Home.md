@@ -2,3 +2,11 @@
 
 ## 「如何か」とは
 「いかがか」と呼びます。Webブラウザ上で動作する「伺か」互換環境です。
+
+## リンク集
+
++ 最新のデモ [demo](http://ikagaka.github.io/Ikagaka.demo/)
++ 公式発表 [bbs](http://uka.jpn.org/test/read.cgi/unyu/1416718339/)
++ 実装状況 [ikadoc](https://github.com/Narazaka/ikadoc/)
++ 如何かの略歴 [略歴](http://www5f.biglobe.ne.jp/~nobml/sakura/ikaga2.html)
++ Twitter [#ikagaka](https://twitter.com/hashtag/ikagaka)
