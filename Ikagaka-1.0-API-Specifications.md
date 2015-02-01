@@ -8,14 +8,12 @@ Webブラウザで動く伺か互換環境"如何か"はIkagaka1.0仕様に基�
 
 # Ikagaka Compornents
 
-* NamedManager API
-  * Shell API
-  * Balloon API
-* NanikaManager API
-  * Nanika API
-    * Ghost API
-    * SakuraScript API
-* FileSystem
+* NamedManager API - ゴーストの見た目のウインドウマネージャのIFを定義します
+  * Named API - スコープ切り替えのIFを定義します
+    * Shell API - Webブラウザ環境で動作するシェル描画エンジンが満たすべきIFを定義します
+    * Balloon API - Webブラウザ環境で動作するバルーン描画エンジンが満たすべきIFを定義します
+* Ghost API - Webブラウザ環境で動作するSakuraScript生成エンジン(栞)が満たすべきIFを定義します
+* Storage API - Shell/Balloon/Ghost APIに渡されるFileSystemのラッパIFを定義します
 
 ## Ikagaka NamedManager API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
