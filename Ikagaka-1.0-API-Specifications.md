@@ -2,6 +2,17 @@
 
 Webブラウザで動く伺か互換環境"如何か"はIkagaka1.0仕様に基づいたコンポーネントを組み合わせて開発されています。
 
+# Ikagaka Compornents
+
+* NamedManager API
+  * Shell API
+  * Balloon API
+* NanikaManager API
+  * Nanika API
+    * Ghost API
+    * SakuraScript API
+* FileSystem
+
 ## Ikagaka NamedManager API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 
