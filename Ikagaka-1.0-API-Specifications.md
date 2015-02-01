@@ -15,19 +15,25 @@ Webブラウザで動く伺か互換環境"如何か"はIkagaka1.0仕様に基�
 * [Ghost API](#Ikagaka-Ghost-API) - Webブラウザ環境で動作するSakuraScript生成エンジン(栞)が満たすべきIFを定義します
 * [Storage API](#Ikagaka-Storage-API) - Shell/Balloon/Ghost APIに渡されるFileSystemのラッパIFを定義します
 
-## Ikagaka NamedManager API
+# Ikagaka NamedManager API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
-
+## Ikagaka Named API
 ### Ikagaka Shell API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 
 ### Ikagaka Balloon API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 
-## Ikagaka Ghost API
+# Ikagaka NanikaManager API
+
+## Ikagaka Nanika API
+
+### Ikagaka SakuraScript API
+
+### Ikagaka Ghost API
 see also: https://github.com/Ikagaka/Ghost.js/wiki/Ikagaka-Ghost-API
 
-## Ikagaka Storage API
+# Ikagaka Storage API
 see also: https://github.com/Ikagaka/NanikaStorage
 
 see also: https://github.com/Ikagaka/NarLoader
