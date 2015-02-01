@@ -29,11 +29,21 @@ see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 ## Ikagaka Ghost API
 see also: https://github.com/Ikagaka/Ghost.js/wiki/Ikagaka-Ghost-API
 
-## Ikagaka FileSystem API
-
+## Ikagaka Storage API
+see also: https://github.com/Ikagaka/NanikaStorage
 see also: https://github.com/Ikagaka/NarLoader
 
 ```typescript
+interface NanikaStorageObject {
+  ghost( dirpath: string, directory?: NanikaDirectoryObject, merge?: boolean ): Promise<NanikaDirectoryObject>;
+  base_profile(profile?: BaseProfileObject): Promise<BaseProfileObject>;
+  ghosts(): Promise<string[]>;
+  shells( dirpath: string ): Promise<string[]>;
+  ghost_names(): Promise<string[]>;
+  ghost_name( dirpath: string ): Promise<string[]>;
+  shell_name( dirpath: string, shellpath: string ): Promise<string[]>;
+}
+
 interface NanikaDirectoryObject {
   files: { [filepath]: NanikaFileObject; };
   asArrayBuffer(): { [filepath]: ArrayBuffer; };
