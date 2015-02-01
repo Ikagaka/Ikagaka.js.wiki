@@ -34,35 +34,44 @@ see also: https://github.com/Ikagaka/NanikaStorage
 see also: https://github.com/Ikagaka/NarLoader
 
 ```typescript
-interface NanikaStorageObject {
-  ghost( dirpath: string, directory?: NanikaDirectoryObject, merge?: boolean ): Promise<NanikaDirectoryObject>;
-  base_profile(profile?: BaseProfileObject): Promise<BaseProfileObject>;
-  ghosts(): Promise<string[]>;
-  shells( dirpath: string ): Promise<string[]>;
-  ghost_names(): Promise<string[]>;
-  ghost_name( dirpath: string ): Promise<string[]>;
-  shell_name( dirpath: string, shellpath: string ): Promise<string[]>;
+interface NanikaStorageIF {
+  ghost( dirpath: string ): Promise<NanikaDirectoryIF>;
+  ghost( dirpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  ghost_master( dirpath: string ): Promise<NanikaDirectoryIF>;
+  ghost_master( dirpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  balloon( dirpath: string): Promise<NanikaDirectoryIF>;
+  balloon( dirpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  shell( dirpath: string, shellpath: string ): Promise<NanikaDirectoryIF>;
+  shell( dirpath: string, shellpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  base_profile(): Promise<BaseProfileIF>;
+  base_profile( profile: BaseProfileObject ): Promise<BaseProfileIF>;
+  ghost_profile( dirpath: string): Promise<GhostProfileIF>;
+  ghost_profile( dirpath: string, profile: GhostProfileIF ): Promise<GhostProfileIF>;
+  balloon_profile( dirpath: string): Promise<BalloonProfileIF>;
+  balloon_profile( dirpath: string, profile: BalloonProfileIF ): Promise<BalloonProfileIF>;
+  shell_profile( dirpath: string ): Promise<ShellProfileIF>;
+  shell_profile( dirpath: string, profile: ShellProfileIF ): Promise<ShellProfileIF>;
 }
 
-interface NanikaDirectoryObject {
-  files: { [filepath]: NanikaFileObject; };
+interface BaseProfileIF {}
+interface GhostProfileIF {}
+interface BalloonProfileIF {}
+interface ShellProfileIF {}
+
+interface NanikaDirectoryIF {
+  files: { [filepath]: NanikaFileIF|NanikaDirectoryIF; };
   asArrayBuffer(): { [filepath]: ArrayBuffer; };
   listChildren(): string[];
-  addDirectory( dir: NanikaDirectoryObject | { [filepath]: ArrayBuffer; }, options: NanikaDirectoryOptionObject ): NanikaDirectoryObject;
-  getDirectory( dirpath: string, options: NanikaDirectoryOptionObject ): NanikaDirectoryObject;
-  wrapDirectory( dirpath: string, options: NanikaDirectoryOptionObject ): NanikaDirectoryObject;
-  getElements( elempaths: string[], options: NanikaDirectoryOptionObject ): NanikaDirectory;
-  removeElements( elempaths: string[], options: NanikaDirectoryOptionObject ): NanikaDirectory;
+  addDirectory( dir: { [filepath]: ArrayBuffer; } ): NanikaDirectoryIF;
+  getDirectory( dirpath: string ): NanikaDirectoryIF;
+  wrapDirectory( dirpath: string ): NanikaDirectoryIF;
+  getElements( elempaths: string[] ): NanikaDirectoryIF;
+  removeElements( elempaths: string[] ): NanikaDirectoryIF;
   hasElement( elempath: string ): boolean;
 }
 
-interface NanikaDirectoryOptionObject {
-  has_install: booleam;
-  has_descript: boolean;
-}
-
-interface NanikaFileObject {
-  buffer(): ArrayBuffer;
-  toString(): string;
+interface NanikaFileIF {
+  buffer(): Promise<ArrayBuffer>;
+  toString(): Promise<string>;
 }
 ```
