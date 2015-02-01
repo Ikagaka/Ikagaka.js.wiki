@@ -12,9 +12,9 @@ Webブラウザで動く伺か互換環境"如何か"はIkagaka1.0仕様に基�
   * [Named API](#ikagaka-named-api) - スコープ切り替えのIFを定義します
     * [Shell API](#ikagaka-shell-api) - Webブラウザ環境で動作するシェル描画エンジンが満たすべきIFを定義します
     * [Balloon API](#ikagaka-balloon-api) - Webブラウザ環境で動作するバルーン描画エンジンが満たすべきIFを定義します
-* [NanikaManager API](#ikagaka-nanikamanager-api) - 
-  * [Nanika API](#ikagaka-nanika-api) - 
-    * [SakuraScript API](#ikagaka-sakurascript-api) - 
+* [NanikaManager API](#ikagaka-nanikamanager-api) - 仕様外
+  * [Nanika API](#ikagaka-nanika-api) - 仕様外
+    * [SakuraScript API](#ikagaka-sakurascript-api) - Named APIを利用したSakuraScript再生エンジンが満たすべきIFを定義します
     * [Ghost API](#ikagaka-ghost-api) - Webブラウザ環境で動作するSakuraScript生成エンジン(栞)が満たすべきIFを定義します
 * [Storage API](#ikagaka-storage-api) - Shell/Balloon/Ghost APIに渡されるFileSystemのラッパIFを定義します
 
