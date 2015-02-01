@@ -8,15 +8,15 @@ Webブラウザで動く伺か互換環境"如何か"はIkagaka1.0仕様に基�
 
 # Ikagaka Compornents
 
-* [NamedManager API](#Ikagaka-NamedManager-API) - ゴーストの見た目のウインドウマネージャのIFを定義します
-  * [Named API](#Ikagaka-Named-API) - スコープ切り替えのIFを定義します
-    * [Shell API](#Ikagaka-Shell-API) - Webブラウザ環境で動作するシェル描画エンジンが満たすべきIFを定義します
-    * [Balloon API](#Ikagaka-Balloon-API) - Webブラウザ環境で動作するバルーン描画エンジンが満たすべきIFを定義します
-* [NanikaManager API](#Ikagaka-NanikaManager-API) - 
-  * [Nanika API](#Ikagaka-Nanika-API) - 
-    * [SakuraScript API](#Ikagaka-SakuraScript-API) - 
-    * [Ghost API](#Ikagaka-Ghost-API) - Webブラウザ環境で動作するSakuraScript生成エンジン(栞)が満たすべきIFを定義します
-* [Storage API](#Ikagaka-Storage-API) - Shell/Balloon/Ghost APIに渡されるFileSystemのラッパIFを定義します
+* [NamedManager API](#ikagaka-namedmanager-api) - ゴーストの見た目のウインドウマネージャのIFを定義します
+  * [Named API](#ikagaka-named-api) - スコープ切り替えのIFを定義します
+    * [Shell API](#ikagaka-shell-api) - Webブラウザ環境で動作するシェル描画エンジンが満たすべきIFを定義します
+    * [Balloon API](#ikagaka-balloon-api) - Webブラウザ環境で動作するバルーン描画エンジンが満たすべきIFを定義します
+* [NanikaManager API](#ikagaka-nanikamanager-api) - 
+  * [Nanika API](#ikagaka-nanika-api) - 
+    * [SakuraScript API](#ikagaka-sakurascript-api) - 
+    * [Ghost API](#ikagaka-ghost-api) - Webブラウザ環境で動作するSakuraScript生成エンジン(栞)が満たすべきIFを定義します
+* [Storage API](#ikagaka-storage-api) - Shell/Balloon/Ghost APIに渡されるFileSystemのラッパIFを定義します
 
 # Ikagaka NamedManager API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
