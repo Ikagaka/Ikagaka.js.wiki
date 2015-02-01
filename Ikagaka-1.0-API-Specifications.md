@@ -44,7 +44,7 @@ interface NanikaStorageIF {
   shell( dirpath: string, shellpath: string ): Promise<NanikaDirectoryIF>;
   shell( dirpath: string, shellpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
   base_profile(): Promise<BaseProfileIF>;
-  base_profile( profile: BaseProfileObject ): Promise<BaseProfileIF>;
+  base_profile( profile: BaseProfileIF ): Promise<BaseProfileIF>;
   ghost_profile( dirpath: string): Promise<GhostProfileIF>;
   ghost_profile( dirpath: string, profile: GhostProfileIF ): Promise<GhostProfileIF>;
   balloon_profile( dirpath: string): Promise<BalloonProfileIF>;
@@ -71,7 +71,7 @@ interface NanikaDirectoryIF {
 }
 
 interface NanikaFileIF {
-  buffer(): Promise<ArrayBuffer>;
+  read(): Promise<ArrayBuffer>;
   toString(): Promise<string>;
 }
 ```
