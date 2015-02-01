@@ -31,6 +31,7 @@ see also: https://github.com/Ikagaka/Ghost.js/wiki/Ikagaka-Ghost-API
 
 ## Ikagaka Storage API
 see also: https://github.com/Ikagaka/NanikaStorage
+
 see also: https://github.com/Ikagaka/NarLoader
 
 ```typescript
@@ -61,31 +62,53 @@ interface NanikaStorageIF {
 
   base_profile(): Promise<BaseProfileIF>;
   base_profile( profile: BaseProfileIF ): Promise<BaseProfileIF>;
+  // base_profile().then((profile)=>{});
   ghost_profile( dirpath: string): Promise<GhostProfileIF>;
   ghost_profile( dirpath: string, profile: GhostProfileIF ): Promise<GhostProfileIF>;
+  // ns.ghost_profile("origin").then((profile)=>{});
   balloon_profile( dirpath: string): Promise<BalloonProfileIF>;
   balloon_profile( dirpath: string, profile: BalloonProfileIF ): Promise<BalloonProfileIF>;
+  // ns.balloon_profile("origin").then((profile)=>{});
   shell_profile( dirpath: string ): Promise<ShellProfileIF>;
-  shell_profile( dirpath: string, profile: ShellProfileIF ): Promise<ShellProfileIF>;
-  // プロファイルを読み出し、書き込みします。
+  shell_profile( dirpath: string, shellpath: string, profile: ShellProfileIF ): Promise<ShellProfileIF>;
+  // ns.shell_profile("ako", "master").then((profile)=>{});
+  // プロファイルの読み出し、書き込みをします。
 }
 
 interface BaseProfileIF {}
 interface GhostProfileIF {}
 interface BalloonProfileIF {}
 interface ShellProfileIF {}
-// プロファイルのJSONのスキーマです。
+// プロファイルのJSONのスキーマ。
 
 interface NanikaDirectoryIF {
-  files(): Promise<{ [filepath]: NanikaFileIF|NanikaDirectoryIF; }>;
   asArrayBuffer(): Promise<{ [filepath]: ArrayBuffer; }>;
+  // 子孫パスファイル/ディレクトリを一括でArrayBufferで読み込む
+  // filepathキーはカレントディレクトリからの子孫パス。
+
   listChildren(): Promise<string[]>;
+  // 子ファイル/ディレクトリ一覧
+
   addDirectory( dir: { [filepath]: ArrayBuffer; } ): NanikaDirectoryIF;
+  // var new_nd = nd.addDirectory({ "profile/setting.json": file.buffer});
+  // dir: カレントディレクトリにマージするファイルのハッシュ。キーはカレントディレクトリからの子孫パス
+
   getDirectory( dirpath: string ): NanikaDirectoryIF;
-  wrapDirectory( dirpath: string ): NanikaDirectoryIF;
-  getElements( elempaths: string[] ): NanikaDirectoryIF;
-  removeElements( elempaths: string[] ): NanikaDirectoryIF;
+  // var new_nd = nd.getDirectory('ghost/master');
+  // dirpath: カレントディレクトリからの子孫ファイル/ディレクトリパス
+
+  getElements( elempaths: string[] ): Promise<NanikaDirectoryIF>;
+  // var new_nd = nd.getElements(['ghost', 'shell']);
+  // elempaths: カレントディレクトリからの子孫ファイル/ディレクトリパスの配列
+
+  removeElements( elempaths: string[] ): Promise<NanikaDirectoryIF>;
+  // var new_nd = nd.removeElements(['myballoon']);
+  // elempaths: カレントディレクトリからの子孫ファイル/ディレクトリパスの配列
+  // 返り値: 削除後のカレントディレクトリ
+
   hasElement( elempath: string ): Promise<boolean>;
+  // var exists = nd.hasElement('shell/hoge');
+  // elempath: カレントディレクトリからの子孫ファイル/ディレクトリパス
 }
 
 interface NanikaFileIF {
