@@ -36,13 +36,29 @@ see also: https://github.com/Ikagaka/NarLoader
 ```typescript
 interface NanikaStorageIF {
   ghost( dirpath: string ): Promise<NanikaDirectoryIF>;
-  ghost( dirpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  ghost( dirpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
+  // storage.ghost('akos').then(function(dir){...});
+  // storage.ghost('akos', dir).then(function(dir){...});
+  // dirpathで指定されたゴーストディレクトリbaseware/ghost/dirpath/を読み出し、書き込みします。
+  // 引数directoryはNanikaDirectoryです。
+  // 引数directoryが指定されれば内容をファイルシステムに書き込みます。 mergeがtrueなら上書き、そうでないなら以前の内容を削除してから書き込みます。
+  // 返り値はファイルシステムから読み出したNanikaDirectoryを解決値とするPromiseです。
+
   ghost_master( dirpath: string ): Promise<NanikaDirectoryIF>;
-  ghost_master( dirpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  ghost_master( dirpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
+  // storage.ghost_master('akos').then(function(dir){...});
+  // storage.ghost_master('akos', dir).then(function(dir){...});
+
   balloon( dirpath: string): Promise<NanikaDirectoryIF>;
-  balloon( dirpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  balloon( dirpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
+  // storage.balloon('origin').then(function(dir){...});
+  // storage.balloon('origin', dir).then(function(dir){...});
+
   shell( dirpath: string, shellpath: string ): Promise<NanikaDirectoryIF>;
-  shell( dirpath: string, shellpath: string, directory: NanikaDirectoryIF, merge: boolean ): Promise<NanikaDirectoryIF>;
+  shell( dirpath: string, shellpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
+  // storage.shell('akos', 'master').then(function(dir){...});
+  // storage.shell('akos', 'master', dir).then(function(dir){...});
+
   base_profile(): Promise<BaseProfileIF>;
   base_profile( profile: BaseProfileIF ): Promise<BaseProfileIF>;
   ghost_profile( dirpath: string): Promise<GhostProfileIF>;
@@ -51,23 +67,25 @@ interface NanikaStorageIF {
   balloon_profile( dirpath: string, profile: BalloonProfileIF ): Promise<BalloonProfileIF>;
   shell_profile( dirpath: string ): Promise<ShellProfileIF>;
   shell_profile( dirpath: string, profile: ShellProfileIF ): Promise<ShellProfileIF>;
+  // プロファイルを読み出し、書き込みします。
 }
 
 interface BaseProfileIF {}
 interface GhostProfileIF {}
 interface BalloonProfileIF {}
 interface ShellProfileIF {}
+// プロファイルのJSONのスキーマです。
 
 interface NanikaDirectoryIF {
-  files: { [filepath]: NanikaFileIF|NanikaDirectoryIF; };
-  asArrayBuffer(): { [filepath]: ArrayBuffer; };
-  listChildren(): string[];
+  files(): Promise<{ [filepath]: NanikaFileIF|NanikaDirectoryIF; }>;
+  asArrayBuffer(): Promise<{ [filepath]: ArrayBuffer; }>;
+  listChildren(): Promise<string[]>;
   addDirectory( dir: { [filepath]: ArrayBuffer; } ): NanikaDirectoryIF;
   getDirectory( dirpath: string ): NanikaDirectoryIF;
   wrapDirectory( dirpath: string ): NanikaDirectoryIF;
   getElements( elempaths: string[] ): NanikaDirectoryIF;
   removeElements( elempaths: string[] ): NanikaDirectoryIF;
-  hasElement( elempath: string ): boolean;
+  hasElement( elempath: string ): Promise<boolean>;
 }
 
 interface NanikaFileIF {
