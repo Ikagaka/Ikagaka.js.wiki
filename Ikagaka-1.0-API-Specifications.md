@@ -47,6 +47,8 @@ see also: https://github.com/Ikagaka/NanikaStorage
 
 see also: https://github.com/Ikagaka/NarLoader
 
+see also: https://github.com/Ikagaka/Ghost.js/issues/13
+
 ```typescript
 interface NanikaStorageIF {
   ghost( dirpath: string ): Promise<NanikaDirectoryIF>;
