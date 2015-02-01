@@ -20,7 +20,7 @@ see also: https://github.com/Ikagaka/NarLoader
 
 ```typescript
 interface NanikaDirectoryObject {
-  files: { [filepath]: NanikaFile; };
+  files: { [filepath]: NanikaFileObject; };
   asArrayBuffer(): { [filepath]: ArrayBuffer; };
   listChildren(): string[];
   addDirectory( dir: NanikaDirectoryObject | { [filepath]: ArrayBuffer; }, options: NanikaDirectoryOptionObject ): NanikaDirectoryObject;
