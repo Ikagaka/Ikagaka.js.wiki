@@ -47,31 +47,31 @@ interface NanikaStorageIF {
 
   ghost_master( dirpath: string ): Promise<NanikaDirectoryIF>;
   ghost_master( dirpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
-  // storage.ghost_master('akos').then(function(dir){...});
-  // storage.ghost_master('akos', dir).then(function(dir){...});
+  // storage.ghost_master('akos').then((dir)=>{...});
+  // storage.ghost_master('akos', dir).then((dir)=>{...});
 
   balloon( dirpath: string): Promise<NanikaDirectoryIF>;
   balloon( dirpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
-  // storage.balloon('origin').then(function(dir){...});
-  // storage.balloon('origin', dir).then(function(dir){...});
+  // storage.balloon('origin').then((dir)=>{...});
+  // storage.balloon('origin', dir).then((dir)=>{...});
 
   shell( dirpath: string, shellpath: string ): Promise<NanikaDirectoryIF>;
   shell( dirpath: string, shellpath: string, directory: NanikaDirectoryIF, merge?: boolean ): Promise<NanikaDirectoryIF>;
-  // storage.shell('akos', 'master').then(function(dir){...});
-  // storage.shell('akos', 'master', dir).then(function(dir){...});
+  // storage.shell('akos', 'master').then((dir)=>{...});
+  // storage.shell('akos', 'master', dir).then((dir)=>{...});
 
   base_profile(): Promise<BaseProfileIF>;
   base_profile( profile: BaseProfileIF ): Promise<BaseProfileIF>;
-  // base_profile().then((profile)=>{});
+  // base_profile().then((profile)=>{...});
   ghost_profile( dirpath: string): Promise<GhostProfileIF>;
   ghost_profile( dirpath: string, profile: GhostProfileIF ): Promise<GhostProfileIF>;
-  // ns.ghost_profile("origin").then((profile)=>{});
+  // ns.ghost_profile("origin").then((profile)=>{...});
   balloon_profile( dirpath: string): Promise<BalloonProfileIF>;
   balloon_profile( dirpath: string, profile: BalloonProfileIF ): Promise<BalloonProfileIF>;
-  // ns.balloon_profile("origin").then((profile)=>{});
+  // ns.balloon_profile("origin").then((profile)=>{...});
   shell_profile( dirpath: string ): Promise<ShellProfileIF>;
   shell_profile( dirpath: string, shellpath: string, profile: ShellProfileIF ): Promise<ShellProfileIF>;
-  // ns.shell_profile("ako", "master").then((profile)=>{});
+  // ns.shell_profile("ako", "master").then((profile)=>{...});
   // プロファイルの読み出し、書き込みをします。
 }
 
@@ -90,24 +90,24 @@ interface NanikaDirectoryIF {
   // 子ファイル/ディレクトリ一覧
 
   addDirectory( dir: { [filepath]: ArrayBuffer; } ): NanikaDirectoryIF;
-  // var new_nd = nd.addDirectory({ "profile/setting.json": file.buffer});
+  // nd.addDirectory({ "profile/setting.json": file.buffer}).then((dir)=>{...});
   // dir: カレントディレクトリにマージするファイルのハッシュ。キーはカレントディレクトリからの子孫パス
 
   getDirectory( dirpath: string ): NanikaDirectoryIF;
-  // var new_nd = nd.getDirectory('ghost/master');
+  // nd.getDirectory('ghost/master').then((dir)=>{...});
   // dirpath: カレントディレクトリからの子孫ファイル/ディレクトリパス
 
   getElements( elempaths: string[] ): Promise<NanikaDirectoryIF>;
-  // var new_nd = nd.getElements(['ghost', 'shell']);
+  // nd.getElements(['ghost', 'shell']).then((dir)=>{...});
   // elempaths: カレントディレクトリからの子孫ファイル/ディレクトリパスの配列
 
   removeElements( elempaths: string[] ): Promise<NanikaDirectoryIF>;
-  // var new_nd = nd.removeElements(['myballoon']);
+  // nd.removeElements(['myballoon']).then((dir)=>{...});
   // elempaths: カレントディレクトリからの子孫ファイル/ディレクトリパスの配列
   // 返り値: 削除後のカレントディレクトリ
 
   hasElement( elempath: string ): Promise<boolean>;
-  // var exists = nd.hasElement('shell/hoge');
+  // nd.hasElement('shell/hoge').then((exists)=>{...});
   // elempath: カレントディレクトリからの子孫ファイル/ディレクトリパス
 }
 
