@@ -20,7 +20,10 @@ Webブラウザで動く伺か互換環境"如何か"はIkagaka1.0仕様に基�
 
 # Ikagaka NamedManager API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
+
 ## Ikagaka Named API
+see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
+
 ### Ikagaka Shell API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 
@@ -28,10 +31,13 @@ see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 see also: https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Named-API
 
 # Ikagaka NanikaManager API
+see also: https://github.com/Ikagaka/Nanika
 
 ## Ikagaka Nanika API
+see also: https://github.com/Ikagaka/Nanika
 
 ### Ikagaka SakuraScript API
+see also: https://github.com/Ikagaka/SakuraScriptPlayer.js/wiki/
 
 ### Ikagaka Ghost API
 see also: https://github.com/Ikagaka/Ghost.js/wiki/Ikagaka-Ghost-API
