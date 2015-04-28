@@ -1,7 +1,7 @@
 # 伺か互換環境「如何か」
 
 ## 「如何か」とは
-「いかがか」と呼びます。Webブラウザ上で動作する「伺か」互換環境です。
+「いかがか」と呼びます。Webブラウザ上で動作する「伺か」互換環境・・・のインターフェース仕様の名前です。
 
 + 最新のデモ - [デモページ](http://ikagaka.github.io/Ikagaka.demo/)
 + 議論 - [如何か開発スレッド うにゅう＠もどき板](http://uka.jpn.org/test/read.cgi/unyu/1416718339/)
@@ -39,8 +39,10 @@ JavaScript環境へ移植された栞です。
 
 
 ## 標準化に向けて
-
-コンポーネントの規格を標準化し公開することで再利用性、換装性を高める。
+如何か(Ikagaka)は当初はソフトウェアの名前を指すものでした。
+しかしながら各機能のコンポーネント化を進めた結果、「如何か」というひとつのソフトウェアは消滅しました。
+現在「Ikagaka」はWeb伺か互換環境の各コンポーネントのインターフェース仕様のことを差します。
+コンポーネントのインターフェース仕様を標準化し公開することで再利用性、換装性を高めます。
 
 + https://github.com/Ikagaka/Ikagaka.js/wiki/Ikagaka-1.0-API-Specifications
  + https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Shell-API
