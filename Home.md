@@ -26,9 +26,12 @@
 ## JS栞
 
 JavaScript環境へ移植された栞です。
-
-+ https://github.com/Narazaka/kawari.js
-+ https://github.com/Narazaka/kawari7.js
-+ https://github.com/Narazaka/aya5.js
-+ https://github.com/Narazaka/yaya.js
-+ https://github.com/Narazaka/libsatori.js
++ 華和梨
+ + https://github.com/Narazaka/kawari.js
+ + https://github.com/Narazaka/kawari7.js
++ 文
+ + https://github.com/Narazaka/aya5.js
++ YAYA
+ + https://github.com/Narazaka/yaya.js
++ 里々
+ + https://github.com/Narazaka/libsatori.js
