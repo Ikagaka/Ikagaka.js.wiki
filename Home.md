@@ -26,6 +26,7 @@
 ## JS栞
 
 JavaScript環境へ移植された栞です。
+
 + 華和梨
  + https://github.com/Narazaka/kawari.js
  + https://github.com/Narazaka/kawari7.js
@@ -35,3 +36,12 @@ JavaScript環境へ移植された栞です。
  + https://github.com/Narazaka/yaya.js
 + 里々
  + https://github.com/Narazaka/libsatori.js
+
+
+## 標準化に向けて
+
+コンポーネントの規格を標準化し公開することで再利用性、換装性を高める。
+
++ https://github.com/Ikagaka/Ikagaka.js/wiki/Ikagaka-1.0-API-Specifications
+ + https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Shell-API
+ + https://github.com/Ikagaka/Ghost.js/wiki/Ikagaka-Ghost-API
