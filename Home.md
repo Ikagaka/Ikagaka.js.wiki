@@ -3,6 +3,26 @@
 ## 「如何か」とは
 「いかがか」と呼びます。Webブラウザ上で動作する「伺か」互換環境です。
 
+その実態は様々なコンポーネントの集合体です。
+
++ [NarLoader](https://github.com/Ikagaka/NarLoader) - JSでnarファイルを扱う
++ [Nanika](https://github.com/Ikagaka/Nanika) - JS栞にSHIORIリクエストを投げる
+ + [NanikaDefaultPlugin](https://github.com/Ikagaka/NanikaDefaultPlugin) - SHIORIイベント定義
+ + [NanikaDefaultEventDefinition](https://github.com/Ikagaka/NanikaDefaultEventDefinition) - SHIORIイベント定義
+ + [Ghost.js](https://github.com/Ikagaka/Ghost.js) - JS栞へのインターフェース
+ + [SakuraScriptPlayer.js](https://github.com/Ikagaka/SakuraScriptPlayer.js) - SakuraScript実行エンジン
+  + [cuttlebone](https://github.com/Ikagaka/cuttlebone) - シェル描画エンジン
+
+## JS栞
+
+JavaScript環境へ移植された栞です。
+
++ https://github.com/Narazaka/kawari.js
++ https://github.com/Narazaka/kawari7.js
++ https://github.com/Narazaka/aya5.js
++ https://github.com/Narazaka/yaya.js
++ https://github.com/Narazaka/libsatori.js
+
 ## リンク集
 
 + 最新のデモ [デモページ](http://ikagaka.github.io/Ikagaka.demo/)
