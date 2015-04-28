@@ -41,8 +41,8 @@ JavaScript環境へ移植された栞です。
 ## 標準化に向けて
 如何か(Ikagaka)は当初はソフトウェアの名前を指すものでした。
 しかしながら各機能のコンポーネント化を進めた結果、「如何か」というひとつのソフトウェアは消滅しました。
-現在「Ikagaka」はWeb伺か互換環境の各コンポーネントのインターフェース仕様のことを差します。
-コンポーネントのインターフェース仕様を標準化し公開することで再利用性、換装性を高めます。
+現在「Ikagaka」はWeb伺か互換環境の各コンポーネントのインターフェース仕様のことを指します。
+コンポーネントのインターフェース仕様を標準化し、公開することで、再利用性・換装性を高めます。
 
 + https://github.com/Ikagaka/Ikagaka.js/wiki/Ikagaka-1.0-API-Specifications
  + https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Shell-API
