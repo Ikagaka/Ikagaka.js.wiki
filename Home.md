@@ -17,7 +17,7 @@
 + [NarLoader](https://github.com/Ikagaka/NarLoader) - JSでnarファイルを扱う
 + [Nanika](https://github.com/Ikagaka/Nanika) - それぞれのライブラリの初期化や仲介
  + [NanikaDefaultPlugin](https://github.com/Ikagaka/NanikaDefaultPlugin) - SHIORIイベントの発行
- + [NanikaDefaultEventDefinition](https://github.com/Ikagaka/NanikaDefaultEventDefinition) - SHIORIイベントの定義
+  + [NanikaDefaultEventDefinition](https://github.com/Ikagaka/NanikaDefaultEventDefinition) - SHIORIイベントの定義
  + [Ghost.js](https://github.com/Ikagaka/Ghost.js) - JS栞へのインターフェース
  + [SakuraScriptPlayer.js](https://github.com/Ikagaka/SakuraScriptPlayer.js) - SakuraScript実行エンジン
    + [cuttlebone](https://github.com/Ikagaka/cuttlebone) - シェル描画エンジン
