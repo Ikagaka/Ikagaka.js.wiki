@@ -4,7 +4,7 @@
 「いかがか」と呼びます。Webブラウザ上で動作する「伺か」互換環境・・・のインターフェース仕様の名前です。
 
 + 最新のデモ - [デモページ](http://ikagaka.github.io/Ikagaka.demo/)
-+ 議論 - [如何か開発スレッド うにゅう＠もどき板](http://uka.jpn.org/test/read.cgi/unyu/1416718339/)
++ 議論 - <del>[如何か開発スレッド うにゅう＠もどき板](http://uka.jpn.org/test/read.cgi/unyu/1416718339/)</del><add>鯖が死んだっぽい</add>
 + 実装状況 - [ikadoc](https://github.com/Narazaka/ikadoc/)
 + 如何かの略歴 - [略歴様](http://www5f.biglobe.ne.jp/~nobml/sakura/ikaga2.html)
 + Twitter - [#ikagaka](https://twitter.com/hashtag/ikagaka?f=realtime)
@@ -21,7 +21,7 @@
  + [Ghost.js](https://github.com/Ikagaka/Ghost.js) - JS栞へのインターフェース
  + [SakuraScriptPlayer.js](https://github.com/Ikagaka/SakuraScriptPlayer.js) - SakuraScript実行エンジン
    + [cuttlebone](https://github.com/Ikagaka/cuttlebone) - シェル描画エンジン
-
+     * [Shell.js](https://github.com/Ikagaka/Shell.js) - シェルアニメーションをcanvasに描画するレンダラ
 
 ## JS栞
 
