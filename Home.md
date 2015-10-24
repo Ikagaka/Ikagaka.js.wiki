@@ -21,7 +21,7 @@
  + [Ghost.js](https://github.com/Ikagaka/Ghost.js) - JS栞へのインターフェース
  + [SakuraScriptPlayer.js](https://github.com/Ikagaka/SakuraScriptPlayer.js) - SakuraScript実行エンジン
    + [cuttlebone](https://github.com/Ikagaka/cuttlebone) - シェル描画エンジンをまとめたパッケージ
-      + [NamedManager](https://github.com/Ikagaka/NamedManager.js) - ウィンドウマネージャ
+      + [NamedManager.js](https://github.com/Ikagaka/NamedManager.js) - ウィンドウマネージャ
           + [Shell.js](https://github.com/Ikagaka/Shell.js) - シェルアニメーションをcanvasに描画するレンダラ
           + [Balloon.js](https://github.com/Ikagaka/Balloon.js) - バルーンに文字を描画するレンダラ
 
