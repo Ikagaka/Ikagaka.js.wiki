@@ -49,3 +49,7 @@ JavaScript環境へ移植された栞です。
 + https://github.com/Ikagaka/Ikagaka.js/wiki/Ikagaka-1.0-API-Specifications
  + https://github.com/Ikagaka/Named.js/wiki/Ikagaka-Shell-API
  + https://github.com/Ikagaka/Ghost.js/wiki/Ikagaka-Ghost-API
+
+## 関連制作物
+* [legokichi/ukagaka-preview](https://github.com/legokichi/ukagaka-preview)
+  * ゴースト配布ページにてシェルを表示するブックマークレット
